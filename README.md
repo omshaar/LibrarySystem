@@ -110,16 +110,16 @@ The layout uses Bootstrap and jQuery via CDN in `LibrarySystem.Web/Views/Shared/
 
 ## Screenshots
 - Home page
-  - `![Home](docs/screenshots/home.png)`
+  - ![Home](docs/screenshots/home.png)
 - Books list
-  - `![Books](docs/screenshots/books.png)`
+  - ![Books](docs/screenshots/books.png)
 - Users list
-  - `![Users](docs/screenshots/users.png)`
+  - ![Users](docs/screenshots/users.png)
 - Borrowings
-  - `![Borrowings](docs/screenshots/borrowings.png)`
+  - ![Borrowings](docs/screenshots/borrowings.png)
 - Borrow/Return flows
-  - `![Borrow](docs/screenshots/borrow.png)`
-  - `![Return](docs/screenshots/return.png)`
+  - ![Borrow](docs/screenshots/borrow.png)
+  - ![Return](docs/screenshots/return.png)
 
 ## License
 This project is for evaluation purposes.
