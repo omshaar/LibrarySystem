@@ -1,0 +1,89 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4">Welcome to Library System</h1>
+    <p class="lead">Manage your library collection and track book borrowings with ease.</p>
+</div>
+
+<div class="row mb-5">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Total Books</h5>
+                <h2 class="card-text">@ViewBag.TotalBooks</h2>
+            </div>
+            <div class="card-footer">
+                <a asp-controller="Books" asp-action="Index" class="text-white">View All Books</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Total Users</h5>
+                <h2 class="card-text">@ViewBag.TotalUsers</h2>
+            </div>
+            <div class="card-footer">
+                <a asp-controller="Users" asp-action="Index" class="text-white">View All Users</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-info mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Active Borrowings</h5>
+                <h2 class="card-text">@ViewBag.TotalBorrowings</h2>
+            </div>
+            <div class="card-footer">
+                <a asp-controller="Borrowings" asp-action="Index" class="text-white">View All Borrowings</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Overdue Books</h5>
+                <h2 class="card-text">@ViewBag.OverdueBorrowings</h2>
+            </div>
+            <div class="card-footer">
+                <a asp-controller="Borrowings" asp-action="Index" class="text-white">View Overdue Books</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5>Quick Actions</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-grid gap-2">
+                    <a asp-controller="Books" asp-action="Create" class="btn btn-primary mb-2">Add New Book</a>
+                    <a asp-controller="Users" asp-action="Create" class="btn btn-success mb-2">Add New User</a>
+                    <a asp-controller="Borrowings" asp-action="Index" class="btn btn-info text-white mb-2">Manage Borrowings</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5>Search Books</h5>
+            </div>
+            <div class="card-body">
+                <form asp-controller="Books" asp-action="Index" method="get" class="row g-3">
+                    <div class="col-md-8">
+                        <input type="text" name="searchTerm" class="form-control" placeholder="Search by title, author, or ISBN..." />
+                    </div>
+                    <div class="col-md-4">
+                        <button type="submit" class="btn btn-primary w-100">Search</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

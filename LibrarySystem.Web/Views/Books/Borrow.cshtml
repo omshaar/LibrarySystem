@@ -1,0 +1,51 @@
+@model LibrarySystem.Business.DTOs.BookDto
+@{
+    ViewData["Title"] = "Borrow Book";
+}
+
+<h1>Borrow Book</h1>
+
+<div class="card">
+    <div class="card-header">
+        <h4>@Model.Title</h4>
+    </div>
+    <div class="card-body">
+        <p><strong>Author:</strong> @Model.Author</p>
+        <p><strong>ISBN:</strong> @Model.ISBN</p>
+        <p><strong>Available Copies:</strong> @Model.AvailableCopies</p>
+        
+        <hr />
+        
+        <form asp-action="Borrow" method="post">
+            <input type="hidden" name="bookId" value="@Model.BookId" />
+            
+            <div class="form-group mb-3">
+                <label for="userId" class="control-label">Select User</label>
+                <select id="userId" name="userId" class="form-control" required>
+                    <option value="">-- Select User --</option>
+                    @foreach (var user in (IEnumerable<SelectListItem>)ViewBag.Users)
+                    {
+                        <option value="@user.Value">@user.Text</option>
+                    }
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <button type="submit" class="btn btn-success">Borrow Book</button>
+                <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Initialize select2 for better user selection
+        $(document).ready(function() {
+            $('#userId').select2({
+                placeholder: 'Search for a user...',
+                allowClear: true
+            });
+        });
+    </script>
+}

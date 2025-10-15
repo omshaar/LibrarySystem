@@ -1,0 +1,43 @@
+@model LibrarySystem.Business.DTOs.BookDto
+
+@{
+    ViewData["Title"] = "Delete Book";
+}
+
+<h1>Delete Book</h1>
+
+<h3>Are you sure you want to delete this book?</h3>
+<div>
+    <h4>@Model.Title</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Author)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Author)</dd>
+        
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.ISBN)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.ISBN)</dd>
+        
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PublicationYear)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.PublicationYear)</dd>
+        
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.TotalCopies)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.TotalCopies)</dd>
+        
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.AvailableCopies)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.AvailableCopies)</dd>
+    </dl>
+    
+    @if (Model.TotalCopies != Model.AvailableCopies)
+    {
+        <div class="alert alert-warning">
+            <strong>Warning!</strong> There are @(Model.TotalCopies - Model.AvailableCopies) copies of this book currently borrowed.
+            Deleting this book will also remove all associated borrowing records.
+        </div>
+    }
+    
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="BookId" />
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

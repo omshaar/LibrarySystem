@@ -1,0 +1,15 @@
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\LibrarySystem.Business.csproj.AssemblyReference.cache
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\LibrarySystem.Business.GeneratedMSBuildEditorConfig.editorconfig
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\LibrarySystem.Business.AssemblyInfoInputs.cache
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\LibrarySystem.Business.AssemblyInfo.cs
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\LibrarySystem.Business.csproj.CoreCompileInputs.cache
+D:\treaining projects\employment test\LibrarySystem.Business\bin\Debug\net8.0\LibrarySystem.Business.deps.json
+D:\treaining projects\employment test\LibrarySystem.Business\bin\Debug\net8.0\LibrarySystem.Business.dll
+D:\treaining projects\employment test\LibrarySystem.Business\bin\Debug\net8.0\LibrarySystem.Business.pdb
+D:\treaining projects\employment test\LibrarySystem.Business\bin\Debug\net8.0\LibrarySystem.Data.dll
+D:\treaining projects\employment test\LibrarySystem.Business\bin\Debug\net8.0\LibrarySystem.Data.pdb
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\LibraryS.57FEC90B.Up2Date
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\LibrarySystem.Business.dll
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\refint\LibrarySystem.Business.dll
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\LibrarySystem.Business.pdb
+D:\treaining projects\employment test\LibrarySystem.Business\obj\Debug\net8.0\ref\LibrarySystem.Business.dll

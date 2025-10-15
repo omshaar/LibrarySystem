@@ -1,0 +1,12 @@
+D:\treaining projects\employment test\LibrarySystem.Data\bin\Debug\net8.0\LibrarySystem.Data.deps.json
+D:\treaining projects\employment test\LibrarySystem.Data\bin\Debug\net8.0\LibrarySystem.Data.dll
+D:\treaining projects\employment test\LibrarySystem.Data\bin\Debug\net8.0\LibrarySystem.Data.pdb
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\LibrarySystem.Data.csproj.AssemblyReference.cache
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\LibrarySystem.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\LibrarySystem.Data.AssemblyInfoInputs.cache
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\LibrarySystem.Data.AssemblyInfo.cs
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\LibrarySystem.Data.csproj.CoreCompileInputs.cache
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\LibrarySystem.Data.dll
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\refint\LibrarySystem.Data.dll
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\LibrarySystem.Data.pdb
+D:\treaining projects\employment test\LibrarySystem.Data\obj\Debug\net8.0\ref\LibrarySystem.Data.dll

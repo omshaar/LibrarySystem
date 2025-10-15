@@ -1,0 +1,48 @@
+@model LibrarySystem.Business.DTOs.BookDto
+
+@{
+    ViewData["Title"] = "Book Details";
+}
+
+<div class="card">
+    <div class="card-header">
+        <h4>@Model.Title</h4>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.ISBN)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.ISBN)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Author)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Author)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PublicationYear)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.PublicationYear)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Publisher)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Publisher)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Category)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Category)</dd>
+
+            <dt class="col-sm-3">Copies</dt>
+            <dd class="col-sm-9">@Model.AvailableCopies available of @Model.TotalCopies total</dd>
+
+            <dt class="col-sm-3">Status</dt>
+            <dd class="col-sm-9">
+                @if (Model.IsAvailable)
+                {
+                    <span class="badge bg-success">Available</span>
+                }
+                else
+                {
+                    <span class="badge bg-danger">Not Available</span>
+                }
+            </dd>
+        </dl>
+    </div>
+    <div class="card-footer">
+        <a asp-action="Edit" asp-route-id="@Model.BookId" class="btn btn-warning">Edit</a>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>
